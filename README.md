@@ -8,6 +8,8 @@ Start with the [Opus handoff](docs/OPUS-HANDOFF.md) and the [listening prototype
 
 ## Run and deploy
 
+[Run the iPhone Simulator](ios/README.md#run-the-iphone-simulator) to try the offline listening lab or launch the full app with Docker.
+
 Start with the [deployment guide](docs/backend/DEPLOYMENT.md). Configure Supabase, server credentials, and the three public iOS connection settings, then open `ios/Told.xcodeproj` in Xcode 16+.
 
 - [iOS setup and flows](ios/README.md)

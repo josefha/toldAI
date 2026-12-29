@@ -13,13 +13,7 @@ Start with the [listening plan](LISTENING-PLAN.md). The user likes the existing 
 
 Xcode 16, iOS 18, SwiftUI, scheme Told. Run Debug with `--listening-lab` or navigate to You → Listening lab in the signed-in app. This launch argument opens the standalone lab without login or network requests. Relaunch without it for normal navigation. Use the SwiftUI previews in [ListeningLab.swift](../ios/Told/Features/ListeningLab.swift) for light and dark. A dedicated GPT iOS Preview control was unavailable here. The verified preview used Apple's iPhone 16 Pro simulator.
 
-From the repo root, with an iPhone 16 Pro simulator booted, use the following commands. Adjust the device name for another runtime. Keep ad hoc signing enabled for simulator Keychain support.
-
-```sh
-xcodebuild -project ios/Told.xcodeproj -scheme Told -destination 'platform=iOS Simulator,name=iPhone 16 Pro' -derivedDataPath /tmp/told-lab-build CODE_SIGN_IDENTITY=- build
-xcrun simctl install booted /tmp/told-lab-build/Build/Products/Debug-iphonesimulator/Told.app
-xcrun simctl launch --terminate-running-process booted com.toldai.preview --listening-lab
-```
+Follow the [simulator quickstart](../ios/README.md#run-the-iphone-simulator) for Xcode and terminal launch options, device selection, local API startup, switching modes and troubleshooting. Keep ad hoc signing enabled for simulator Keychain support.
 
 [Renderer](../backend/scripts/listening-lab.ts) → [manifest and MP3 files](../ios/Told/Resources/ListeningLab/stories.json) → Debug player. Six real renders used ElevenLabs credits. Playback is free and local. The script uses the project's existing config reader and needs valid local environment settings even though only ElevenLabs receives a request. Timing sidecars allow resuming a partial render. The Xcode project and [Ruby generator](../ios/scripts/generate_project.rb) both include the folder in Debug and exclude it from Release.
 
