@@ -2,7 +2,9 @@
 
 An illustrated, conversational news briefing for iPhone. Five stories matched to your interests, with room to pause, ask, and continue.
 
-SwiftUI iOS 18 app + TypeScript API and worker + Supabase Auth/Postgres/Storage. OpenAI researches public reporting and transcribes questions; ElevenLabs v4 and v4 Turbo narrate the results. The application has no mock mode or bundled sample audio. Test doubles live only in test targets.
+SwiftUI iOS 18 app + TypeScript API and worker + Supabase Auth/Postgres/Storage. OpenAI researches public reporting and transcribes questions; ElevenLabs v4 and v4 Turbo narrate the results. Release builds exclude listening lab audio. Test doubles live only in test targets.
+
+Start with the [Opus handoff](docs/OPUS-HANDOFF.md) and the [listening prototype plan](docs/LISTENING-PLAN.md) for the Debug listening lab and audio experiments.
 
 ## Run and deploy
 

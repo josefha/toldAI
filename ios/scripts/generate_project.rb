@@ -12,11 +12,15 @@ group.new_file('Info.plist')
 config_ref = project.main_group.new_file('Config/App.xcconfig')
 resources = group.new_group('Resources', 'Resources')
 app.resources_build_phase.add_file_reference(resources.new_file('Assets.xcassets'))
+lab = resources.new_file('ListeningLab')
+lab.last_known_file_type = 'folder'
+app.resources_build_phase.add_file_reference(lab)
 Dir.glob(File.join(root, 'Told', 'Resources', '*.aiff')).sort.each do |file|
   app.resources_build_phase.add_file_reference(resources.new_file(File.basename(file)))
 end
 app.build_configurations.each do |config|
   config.base_configuration_reference = config_ref
+  config.build_settings['EXCLUDED_SOURCE_FILE_NAMES'] = 'ListeningLab' if config.name == 'Release'
   config.build_settings.delete('ASSETCATALOG_COMPILER_APPICON_NAME')
   config.build_settings.delete('ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME')
   config.build_settings.merge!({

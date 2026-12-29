@@ -4,7 +4,15 @@ import SwiftUI
     @State private var model = AppModel.live()
     var body: some Scene {
         WindowGroup {
-            RootView().environment(model).tint(Theme.ink)
+            Group {
+                #if DEBUG
+                if ProcessInfo.processInfo.arguments.contains("--listening-lab") {
+                    NavigationStack { ListeningLab() }
+                } else { RootView() }
+                #else
+                RootView()
+                #endif
+            }.environment(model).tint(Theme.ink)
                 .preferredColorScheme(ProcessInfo.processInfo.arguments.contains("--dark") ? .dark : nil)
                 .transformEnvironment(\.dynamicTypeSize) { value in if ProcessInfo.processInfo.arguments.contains("--large-type") { value = .accessibility5 } }
 
@@ -63,7 +71,7 @@ struct MiniPlayer: View {
                         Artwork(name: story.artworkID).frame(width: 42, height: 42).clipShape(RoundedRectangle(cornerRadius: 9))
                         VStack(alignment: .leading, spacing: 3) {
                             Text(model.playback.activeAnswer?.question ?? story.title).font(.subheadline.weight(.medium)).lineLimit(1)
-                            Text(model.playback.isTransitioning ? "Continuing your story…" : model.playback.isPlaying ? "Now playing" : "Continue listening").font(.caption).foregroundStyle(Theme.secondary)
+                            Text(model.playback.waitingForAudio ? "Loading the rest of your answer…" : model.playback.isTransitioning ? "Continuing your story…" : model.playback.isPlaying ? "Now playing" : "Continue listening").font(.caption).foregroundStyle(Theme.secondary)
                         }.frame(maxWidth: .infinity, alignment: .leading)
                     }.contentShape(Rectangle())
                 }.buttonStyle(.plain).accessibilityIdentifier("miniPlayer")

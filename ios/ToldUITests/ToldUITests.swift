@@ -1,6 +1,19 @@
 import XCTest
 
 final class ToldUITests: XCTestCase {
+    @MainActor func testLabSwitchesDuringPlayback() throws {
+        let app = XCUIApplication()
+        app.launchArguments = ["--listening-lab"]
+        app.launch()
+        XCTAssertTrue(app.buttons["Play"].waitForExistence(timeout: 6))
+        app.buttons["Play"].tap()
+        XCTAssertTrue(app.buttons["Pause"].waitForExistence(timeout: 3))
+        app.buttons["Take B"].tap()
+        XCTAssertTrue(app.buttons["Take B"].isSelected)
+        XCTAssertTrue(app.staticTexts["0:02"].waitForExistence(timeout: 5))
+        app.buttons["Pause"].tap()
+        XCTAssertTrue(app.buttons["Play"].exists)
+    }
     @MainActor func testSignedOutScreenHasRealEmailEntry() throws {
         let app = XCUIApplication()
         app.launchArguments = ["--dark"]

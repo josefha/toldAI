@@ -21,7 +21,7 @@ import OSLog
     var transitionSoundsEnabled = true { didSet { store.save(transitionSoundsEnabled, key: "transitionSounds"); if !transitionSoundsEnabled { cuePlayer?.stop() } } }
     private var answerRequestedAt: Date?
     private var audioPartIndex = 0
-    private var waitingForAudio = false
+    private(set) var waitingForAudio = false
     private var audioOffset: Double { guard let parts = activeAnswer?.audioParts else { return 0 }; return parts.prefix(audioPartIndex).reduce(0) { $0 + $1.duration } }
     private var cuePlayer: AVAudioPlayer?
     private var player: AVAudioPlayer?

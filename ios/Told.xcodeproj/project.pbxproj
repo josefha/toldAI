@@ -27,10 +27,12 @@
 		ACDCC1F22895BAAD94C9D5C5 /* LiveBackend.swift in Sources */ = {isa = PBXBuildFile; fileRef = AE2E86E576349F7CCBBFB334 /* LiveBackend.swift */; };
 		ACFE4D6CE3FD2DDE32089EA4 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 27CE232A3BC17657C9B98BDF /* Foundation.framework */; };
 		B478103BBEF1D663D7A518A9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EF8D1C4A1AE2E37C7F78DF53 /* Assets.xcassets */; };
+		AABBCCDD0000000000000004 /* ListeningLab in Resources */ = {isa = PBXBuildFile; fileRef = AABBCCDD0000000000000003 /* ListeningLab */; };
 		BEBA96550DCF2463B892B6FF /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 294E3432B614DD7BF21E7622 /* Components.swift */; };
 		CFC1A9E13C535D15F092EB85 /* Repositories.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2807CFE76408799DDA229387 /* Repositories.swift */; };
 		E00059309C3FB1ACF711846C /* PlaybackController.swift in Sources */ = {isa = PBXBuildFile; fileRef = B988F1E5E8C81984DFCAF18D /* PlaybackController.swift */; };
 		E9057643CFA4D15335543028 /* Profile.swift in Sources */ = {isa = PBXBuildFile; fileRef = 13F805870606934CD8981FC8 /* Profile.swift */; };
+		AABBCCDD0000000000000002 /* ListeningLab.swift in Sources */ = {isa = PBXBuildFile; fileRef = AABBCCDD0000000000000001 /* ListeningLab.swift */; };
 		FC32BF970424277D469E1AC0 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E180404ECA904FB3B61E021C /* AppModel.swift */; };
 		FD71F48B43082E743D28ACE8 /* ToldApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 030A49087D1B93FE7C50AECA /* ToldApp.swift */; };
 		FF2DF27BC2E2E440408828D4 /* culture.aiff in Resources */ = {isa = PBXBuildFile; fileRef = E22C1297C8B0556126AAACDA /* culture.aiff */; };
@@ -58,6 +60,7 @@
 		04C34DA8B5DFE0461DC41A3F /* business.aiff */ = {isa = PBXFileReference; includeInIndex = 1; name = business.aiff; path = Resources/business.aiff; sourceTree = "<group>"; };
 		12D81AAA44DE2ECAE7A3204F /* ToldUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ToldUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		13F805870606934CD8981FC8 /* Profile.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Profile.swift; path = Features/Profile.swift; sourceTree = "<group>"; };
+		AABBCCDD0000000000000001 /* ListeningLab.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ListeningLab.swift; path = Features/ListeningLab.swift; sourceTree = "<group>"; };
 		178A1305DB1F99C2EC3EFA65 /* Onboarding.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Onboarding.swift; path = Features/Onboarding.swift; sourceTree = "<group>"; };
 		240E474D12C7B4F3C71141E3 /* Player.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Player.swift; path = Features/Player.swift; sourceTree = "<group>"; };
 		27CE232A3BC17657C9B98BDF /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
@@ -82,6 +85,7 @@
 		E180404ECA904FB3B61E021C /* AppModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppModel.swift; path = App/AppModel.swift; sourceTree = "<group>"; };
 		E22C1297C8B0556126AAACDA /* culture.aiff */ = {isa = PBXFileReference; includeInIndex = 1; name = culture.aiff; path = Resources/culture.aiff; sourceTree = "<group>"; };
 		EF8D1C4A1AE2E37C7F78DF53 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		AABBCCDD0000000000000003 /* ListeningLab */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = ListeningLab; sourceTree = "<group>"; };
 		FA1247D9473FA3DC7CA2F383 /* Told.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Told.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		FF5F8F97504FC847FECEB19C /* Domain.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Domain.swift; path = Models/Domain.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
@@ -118,6 +122,7 @@
 			isa = PBXGroup;
 			children = (
 				EF8D1C4A1AE2E37C7F78DF53 /* Assets.xcassets */,
+				AABBCCDD0000000000000003 /* ListeningLab */,
 			);
 			name = Resources;
 			path = Resources;
@@ -144,6 +149,7 @@
 				178A1305DB1F99C2EC3EFA65 /* Onboarding.swift */,
 				240E474D12C7B4F3C71141E3 /* Player.swift */,
 				13F805870606934CD8981FC8 /* Profile.swift */,
+				AABBCCDD0000000000000001 /* ListeningLab.swift */,
 				FF5F8F97504FC847FECEB19C /* Domain.swift */,
 				AE2E86E576349F7CCBBFB334 /* LiveBackend.swift */,
 				403502429CC3BFB37927A708 /* MicrophoneRecorder.swift */,
@@ -303,6 +309,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				B478103BBEF1D663D7A518A9 /* Assets.xcassets in Resources */,
+				AABBCCDD0000000000000004 /* ListeningLab in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -341,6 +348,7 @@
 				47BCD55FE1B2C229BA5304BA /* Onboarding.swift in Sources */,
 				7E83478F47F968E2C74FFFD5 /* Player.swift in Sources */,
 				E9057643CFA4D15335543028 /* Profile.swift in Sources */,
+				AABBCCDD0000000000000002 /* ListeningLab.swift in Sources */,
 				005331751CC7564638C3BD46 /* Domain.swift in Sources */,
 				ACDCC1F22895BAAD94C9D5C5 /* LiveBackend.swift in Sources */,
 				89893F81B7717CD77E6C5341 /* MicrophoneRecorder.swift in Sources */,
@@ -390,6 +398,7 @@
 			baseConfigurationReference = A4543F919A5AD2F3C1B5FEE1 /* App.xcconfig */;
 			buildSettings = {
 				CLANG_ENABLE_OBJC_WEAK = NO;
+				EXCLUDED_SOURCE_FILE_NAMES = ListeningLab;
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
 				GENERATE_INFOPLIST_FILE = YES;

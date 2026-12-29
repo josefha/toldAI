@@ -1,0 +1,59 @@
+[
+  {
+    "title": "Where does a search go?",
+    "art": "technology",
+    "transcript": "You type a few words into a search box. By the time you lift your fingers, the results are there.\n\nDid the search engine just read the whole internet?\n\nMost of that work happened before you asked. Small programs called crawlers follow links, visiting pages and bringing back copies. A search engine uses those copies to build an index.\n\nThink of the index at the back of a book. Look up a word, and it tells you which pages to turn to.\n\nThat’s why you can get an answer so quickly. And why a page that changed five minutes ago might still look a little different in the results.",
+    "clips": [
+      {
+        "file": "story-0-A-8241b50a5937.mp3",
+        "duration": 36.36244897959184,
+        "seconds": 15.283399666
+      },
+      {
+        "file": "story-0-B-1adce3a64385.mp3",
+        "duration": 33.56734693877551,
+        "seconds": 11.89229625
+      }
+    ],
+    "model": "eleven_v4",
+    "voice": "Eryn"
+  },
+  {
+    "title": "The quiet after snowfall",
+    "art": "planet",
+    "transcript": "Have you ever stepped outside after a night of snow, and noticed the sound of your own boots?\n\nEverything else seems to have turned down a little.\n\nFresh snow is full of tiny pockets of air. As sound travels into those spaces, some of its energy turns into heat. Less sound bounces back to you.\n\nBut give it a few days. The snow packs down. A hard crust can form, and that surface reflects more sound.\n\nSame street. Same boots. A very different walk home.",
+    "clips": [
+      {
+        "file": "story-1-A-bd2e26e7a426.mp3",
+        "duration": 32.83591836734694,
+        "seconds": 12.116164834000003
+      },
+      {
+        "file": "story-1-B-a07b53742425.mp3",
+        "duration": 30.354285714285716,
+        "seconds": 10.861236083999996
+      }
+    ],
+    "model": "eleven_v4",
+    "voice": "Eryn"
+  },
+  {
+    "title": "A day longer than a year",
+    "art": "daily",
+    "transcript": "Picture a birthday on Venus. By your next birthday, the planet still won’t have finished turning around once.\n\nThat sounds backwards, doesn’t it?\n\nA year measures a trip around the Sun. A rotation measures a turn on the planet’s own axis. On Earth, we squeeze hundreds of turns into a single trip.\n\nVenus takes about two hundred and twenty-five Earth days to go around the Sun. One full turn takes about two hundred and forty-three.\n\nThere’s a catch, though. If you’re counting from sunrise to sunrise, that’s a different clock. Venus spins backwards as it moves along its orbit, so the Sun comes back into view much sooner.",
+    "clips": [
+      {
+        "file": "story-2-A-baaa7ba2533f.mp3",
+        "duration": 41.63918367346939,
+        "seconds": 13.410952375
+      },
+      {
+        "file": "story-2-B-f5a4b6590bf9.mp3",
+        "duration": 39.39265306122449,
+        "seconds": 13.927128125000003
+      }
+    ],
+    "model": "eleven_v4",
+    "voice": "Eryn"
+  }
+]

@@ -18,6 +18,11 @@ struct ProfileView: View {
                 NavigationLink { if let profile = model.profile { EditProfileView(profile: profile) } } label: { Label("Interests & Profile", systemImage: "slider.horizontal.3") }
                 NavigationLink { if let profile = model.profile { PlaybackSettingsView(profile: profile) } } label: { Label("Voice & Playback", systemImage: "waveform") }
             }
+            #if DEBUG
+            NavigationLink { ListeningLab().onAppear { model.playback.pause() } } label: {
+                Label("Listening lab", systemImage: "headphones")
+            }
+            #endif
             Section("About") {
                 NavigationLink { AboutView() } label: { Label("About told.", systemImage: "info.circle") }
                 Text("English").foregroundStyle(.secondary)

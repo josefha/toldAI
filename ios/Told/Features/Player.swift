@@ -77,7 +77,7 @@ struct PlayerView: View {
             case .answered:
                 if let answer = model.playback.activeAnswer {
                     Text(answer.text).font(.subheadline).foregroundStyle(Theme.secondary).lineLimit(3).accessibilityIdentifier("answerText")
-                    Text(model.playback.isTransitioning ? "Up next · Continuing your story…" : "Then, continuing your story").font(.caption).foregroundStyle(Theme.secondary)
+                    Text(model.playback.waitingForAudio ? "Loading the rest of your answer…" : model.playback.isTransitioning ? "Up next · Continuing your story…" : "Then, continuing your story").font(.caption).foregroundStyle(Theme.secondary)
                 }
             case .idle:
                 Text(model.playback.story?.summary ?? "").font(.subheadline).foregroundStyle(Theme.secondary).lineLimit(3)
